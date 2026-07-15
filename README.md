@@ -92,8 +92,6 @@ ORDER BY "Rank";
 - **CTEs** make multi-step logic (aggregate → filter → join) much more readable than nesting subqueries.
 - **Window Functions** (`RANK()`, `ROW_NUMBER()`) let you add analytical context (rank, row position) without collapsing the result set the way `GROUP BY` does.
 - Combining all three in one query mirrors how real-world sales dashboards and reports are built.
-- Reserved keywords in MySQL (e.g. `rows`) can silently break queries if used as column aliases — always pick unambiguous alias names.
-- Correlated subqueries (like finding each customer's max order) can be significantly slower on large tables without an index on the join/filter column.
 
 ## Challenges Faced & How They Were Resolved
 
